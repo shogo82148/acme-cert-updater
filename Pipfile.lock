@@ -18,47 +18,47 @@
     "default": {
         "acme": {
             "hashes": [
-                "sha256:12f7de98431d39028e02daafe512a82a1496964cbebcfe6d9a115147c9ad1861",
-                "sha256:406c2ee832ad7903cba9d300fb53c5f2a66b4fe0793ee0eb8b1a19760db3f71a"
+                "sha256:38f50f8fc31ab8648ec6f9c012a030703a21c56f878f391faa8670d4e6769720",
+                "sha256:8921572593e197b769263a6fc665693eb0f3287c56ce480bb74b2f7130d05c44"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==5.10.0"
+            "version": "==5.11.0"
         },
         "boto3": {
             "hashes": [
-                "sha256:34e1d0fd923c25435c95131e9c2da4bef1c937d2fe2655d59f200601ab53f3fd",
-                "sha256:44a0df026f03730a3b075c0aa21262d2d8361d1457d6d9c86a038548f7e4b537"
+                "sha256:4fd91567b81c77f45ef55843998a1f8a9afe1cd76b5696564911ad8ef7917803",
+                "sha256:a205e807ca85035f6984b2b10da71085e8bb0f7641e849f496bcddff9a3232a2"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==1.44.19"
+            "version": "==1.44.21"
         },
         "botocore": {
             "hashes": [
-                "sha256:52d58a57c30c460fd167c6548327636cb1c9f03e99a0a9194827589d5e843a57",
-                "sha256:9988f00452e58376f2836b27af8572747f14ac00a873b3f4132efeac9c0a12a0"
+                "sha256:34ec56405f4fc3a55c26062c3cdf15dcd93b54e9fdceccbe44637560a66ae984",
+                "sha256:fef991323c5a2eb9beb64fbb90e955464596ff697aa5271edaa93e243139c354"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==1.44.19"
+            "version": "==1.44.21"
         },
         "certbot": {
             "hashes": [
-                "sha256:522517720f39b5ddb5a2841bda87f27693a1f58e9fa90d6823c288822cc9a204",
-                "sha256:a49bb7773b343e32871964983adb95140b1ef771566c5f090f4b7e3f45900f65"
+                "sha256:75740c60d13009386e36fa7696529b7374b9ee2a4d2ad54082bbb4b987765699",
+                "sha256:c18e66171a8a0c2c7d8b4a48d25657c0c6e3df7d5924a3ecf2216ebe61408bd2"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==5.10.0"
+            "version": "==5.11.0"
         },
         "certbot-dns-route53": {
             "hashes": [
-                "sha256:1c30ae56134673c62a7bd4d39516b35c20eee8bb4cfa1788393fc48fdca0b44e",
-                "sha256:6562d2541fbfed109f805ddb6070c7bb08e155719d2fba242dfd22e661f442f1"
+                "sha256:50ff7da83ef49907669c903591faa98ca469dfee2f85703fcac18f60584a629a",
+                "sha256:df9b81d804841a06ff6247c07c16fcd0489c7a81d6109055fd1962d4999f3812"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==5.10.0"
+            "version": "==5.11.0"
         },
         "certifi": {
             "hashes": [
@@ -976,11 +976,11 @@
         },
         "platformdirs": {
             "hashes": [
-                "sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d",
-                "sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea"
+                "sha256:07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207",
+                "sha256:4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"
             ],
             "markers": "python_version >= '3.11'",
-            "version": "==4.14.9"
+            "version": "==4.14.10"
         },
         "pluggy": {
             "hashes": [
