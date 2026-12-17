@@ -8,7 +8,7 @@ workflows:
         - 'github/codeql-action@v4.39.6'
     '.github/workflows/reviewdog.yml':
         - 'actions/checkout@v7.0.1'
-        - 'shogo82148/actions-cfn-lint@v4.88.1'
+        - 'shogo82148/actions-cfn-lint@v4.90.0'
     '.github/workflows/test.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
@@ -39,9 +39,9 @@ dependencies:
         commit: 'sha1-819595899d1cfe1cc8699600736abce75d59edb3'
         owner_id: 9919
         repo_id: 259445878
-    'shogo82148/actions-cfn-lint@v4.88.1':
-        ref: 'v4.88.1'
-        commit: 'sha1-270c1a9c3d02d0bcfef22c516e4f3c9b6ab0c547'
+    'shogo82148/actions-cfn-lint@v4.90.0':
+        ref: 'v4.90.0'
+        commit: 'sha1-2281e48f53528002fef6af3eef36f74449f77716'
         owner_id: 1157344
         repo_id: 224426632
     'shogo82148/actions-commit-and-create-pr@v1.2.0':
