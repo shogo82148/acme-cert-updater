@@ -26,21 +26,21 @@
         },
         "boto3": {
             "hashes": [
-                "sha256:b9d0a13ee218f57a56d29d179af3d1f32b44ee60780cab62594648bb99a881eb",
-                "sha256:dca529420c690925ab33b4ff2e1e73902800ffd2dc97a2306f9c00685d14b2cd"
+                "sha256:0e86307c47e7306b8625554d3c611e5a13024864c7bca670dd25211f20977b22",
+                "sha256:a431015e3ceb770c82c8742c43ab0371045576f36931ed9701698602d20dd974"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==1.45.7"
+            "version": "==1.45.8"
         },
         "botocore": {
             "hashes": [
-                "sha256:792a8b1e0bb8b8468be4f75520410ab484f39d17a735eff4ea3a1c84388da3e6",
-                "sha256:dd1e5b2b43fa5025d6e6ad326cec4abe18b5513e34716a41ae540597afaf6d75"
+                "sha256:5f17347946d1d13293c2ffba1b8c3ea614adf7a1e55f15190db1325527f05464",
+                "sha256:af24fc2f48b7219ebf327d277c0f1be9bced28151f8a3635e98a5c3c8f4f48b6"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==1.45.7"
+            "version": "==1.45.8"
         },
         "certbot": {
             "hashes": [
@@ -471,11 +471,11 @@
         },
         "parsedatetime": {
             "hashes": [
-                "sha256:1683fcfccb23392108d51d5bed660863163768080b8bbbe6c7d48cfb573dc144",
-                "sha256:4f538350c39ab2ee3433bb582dc76ce5bd13b843eedc86ed78f117979692fc0f"
+                "sha256:bf0c06ba321abbadb580e8fd2bf6ef1fe26c0b6b866ce2daa0df24a48fb1b096",
+                "sha256:ca4bcf1b9c7b781b9de6fa96fd6fd6f61029bf19ea4bbe1989b9fc90a003b77e"
             ],
-            "markers": "python_version >= '3.9'",
-            "version": "==2.7"
+            "markers": "python_version >= '3.10'",
+            "version": "==2.8"
         },
         "pycparser": {
             "hashes": [
